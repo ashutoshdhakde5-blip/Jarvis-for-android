@@ -1,4 +1,5 @@
-
+application permissions:
+  
 name: Build JARVIS APK
 
 on:
